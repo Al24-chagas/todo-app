@@ -38,6 +38,12 @@ Just open `index.html` in any browser — no server needed!
 
 <img width="772" height="457" alt="image" src="https://github.com/user-attachments/assets/28c1e6b4-bc54-4957-9ea2-1cb34b053c19" />
 
+Links:
+
+GitHub Pages (público)	https://al24-chagas.github.io/todo-app2/
+AWS S3 (público)	http://todo-app-alchagas.s3-website.eu-north-1.amazonaws.com
+Harmony (Amazon interno)	https://todo-app-alchagas.beta.harmony.a2z.com
+
 
 
 link
