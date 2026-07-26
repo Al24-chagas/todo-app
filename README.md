@@ -42,3 +42,5 @@ Just open `index.html` in any browser — no server needed!
 
 link
 http://todo-app-alchagas.s3-website.eu-north-1.amazonaws.com
+
+Internal plataform: https://todo-app-alchagas.beta.harmony.a2z.com/
